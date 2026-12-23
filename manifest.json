@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "拾页 · 网页正文转 Markdown",
+  "short_name": "拾页",
+  "version": "1.0.0",
+  "description": "一键提取公众号、知乎、掘金、CSDN、少数派、36氪与豆瓣正文，预览确认后复制或下载 Markdown。",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "提取当前页正文"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}
